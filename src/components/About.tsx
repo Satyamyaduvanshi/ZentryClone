@@ -46,7 +46,7 @@ const About = ()=>{
                     <p> The Game of Games begins-your life, now an epic MMORPG</p>
                    
                    <p>
-                    zentry unites every player from countless games and platforms he
+                    zentry unites every player from countless games and platforms
                    </p>
                 </div>
             </div>
